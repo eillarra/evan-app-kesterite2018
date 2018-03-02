@@ -1,0 +1,24 @@
+# --------------------
+# OS or Editor folders
+# --------------------
+.DS_Store
+._*
+.cache
+.idea
+.project
+.settings
+tags
+Thumbs.db
+
+
+# ---
+# APP
+# ---
+*.pyc
+*.pyo
+
+
+# -----------
+# CONFIG VARS
+# -----------
+config.json
