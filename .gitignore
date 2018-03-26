@@ -1,24 +1,11 @@
-# --------------------
-# OS or Editor folders
-# --------------------
 .DS_Store
 ._*
-.cache
-.idea
-.project
-.settings
-tags
-Thumbs.db
 
+__pycache__
+*.py[cod]
+*$py.class
+.mypy_cache
+.vscode
 
-# ---
-# APP
-# ---
-*.pyc
-*.pyo
-
-
-# -----------
-# CONFIG VARS
-# -----------
-config.json
+.coverage
+dev.db
