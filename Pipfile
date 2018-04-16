@@ -8,6 +8,9 @@ python_version = "3.6"
 
 [packages]
 flask = "*"
+flask-sslify = "*"
 gunicorn = "*"
 
 [dev-packages]
+flake8 = "*"
+flake8-mypy = "*"
