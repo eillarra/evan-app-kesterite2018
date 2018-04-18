@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "18716e3b7251ddd894ccaef0a01bb89f4f674ff3f42e7dbde6d4d3a539c43721"
+            "sha256": "0eb593e43e407f9d252533b35ee984d35c0a058b86c9b03271c76426b1b4e77f"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -33,10 +33,10 @@
         },
         "flask-sslify": {
             "hashes": [
-                "sha256:d33e1d3c09cd95154176aa8a7319418e52129fc482dd56d8a8ad7c24500d543e"
+                "sha256:8e972fcd45827c7c1b93b945924b611c7996907446cb65f2b9054eecf721c111"
             ],
             "index": "pypi",
-            "version": "==0.1.5"
+            "version": "==0.1.4"
         },
         "gunicorn": {
             "hashes": [

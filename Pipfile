@@ -8,7 +8,7 @@ python_version = "3.6"
 
 [packages]
 flask = "*"
-flask-sslify = "*"
+flask-sslify = "==0.1.4"
 gunicorn = "*"
 
 [dev-packages]
