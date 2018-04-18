@@ -2,10 +2,11 @@ This website uses [Flask](http://flask.pocoo.org/).
 
 Application dependencies
 ------------------------
-The application uses the [pip Package Manager](http://pip.readthedocs.org/en/latest/) to install dependencies.
-While in development, you will need to read the dependencies from the following file:
+The application uses [Pipenv](https://docs.pipenv.org/#install-pipenv-today) to manage Python packages.
+While in development, you will need to install all dependencies:
 
-    $ pip install -r requirements.txt
+    $ pipenv install --dev
+    $ pipenv shell
 
 Running the server
 ------------------

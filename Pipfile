@@ -8,6 +8,7 @@ python_version = "3.6"
 
 [packages]
 flask = "*"
+flask-contentful = "==0.0.1"
 flask-sslify = "==0.1.4"
 gunicorn = "*"
 
