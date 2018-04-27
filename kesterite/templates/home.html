@@ -1,0 +1,10 @@
+{% extends 'layout.html' %}
+
+
+{% block content %}
+    <div class="row my-5">
+        <div class="col-12">
+            {{ blocks['home.welcome'].content | markdown }}
+        </div>
+    </div>
+{% endblock %}

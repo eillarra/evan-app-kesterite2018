@@ -1,13 +1,10 @@
-FROM python:3.6-alpine
-
-# install Pipenv
-RUN pip install --upgrade pip && pip install pipenv
+FROM python:3.6-alpine3.7
 
 # install app
-RUN set -ex && mkdir /app
+RUN mkdir /app
 WORKDIR /app
 COPY Pipfile Pipfile.lock /app/
-RUN set -ex && pipenv install --deploy --system
+RUN pip install pipenv && pipenv install --deploy --system
 COPY . /app
 
 ENV FLASK_ENV=production

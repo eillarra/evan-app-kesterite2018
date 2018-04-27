@@ -1,16 +1,51 @@
 <!doctype html>
 <html lang="en" prefix="og: http://ogp.me/ns#">
     <head>
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css" integrity="sha384-9gVQ4dYFwwWSjIDZnLEWnxCjeSWFphJiwGPXr1jddIhOegiu1FwO5qRGvFXOdJZ4" crossorigin="anonymous">
+        <link href="https://fonts.googleapis.com/css?family=Nunito:600|Material+Icons" rel="stylesheet">
+        {% assets 'main_css' %}
+            <link rel=stylesheet type=text/css href="{{ ASSET_URL }}">
+        {% endassets %}
         <title>{% block title %}9th European Kesterite Workshop{% endblock %}</title>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         {% block structured_data %}{% endblock %}
         {% block head_scripts %}{% endblock %}
     </head>
-    <body class="bg-light">
-        <div class="container">
-            {% block content %}{% endblock %}
+    <body>
+        <div class="container mt-4">
+            <div class="row">
+                <div class="col-12 col-md-2 text-center">
+                    <img src="{{ url_for('static', filename='kesterite9.png') }}">
+                </div>
+                <div class="col-12 col-md-10">
+                    <h4 class="m-0 mb-3">
+                        <span class="color-kesterite-dark">9th European Kesterite Workshop</span><br>
+                        <span class="color-kesterite">Ghent, 29-30 November 2018</span>
+                    </h4>
+                    <nav class="navbar navbar-expand bg-light p-0">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                            <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+                                <li class="nav-item {% if request.path == '/' %} active{% endif %}">
+                                    <a class="nav-link" href="{{ url_for('home') }}">Home <span class="sr-only">(current)</span></a>
+                                </li>
+                                <li class="nav-item {% if request.path == '/venue/' %} active{% endif %}">
+                                    <a class="nav-link" href="{{ url_for('venue') }}">Venue & Travel</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                    <div class="mt-4">
+                        {% block content %}{% endblock %}
+                        <footer class="my-5 color-grey">
+                            <small>&copy; 2018 Ghent University</small>
+                        </footer>
+                    </div>
+                </div>
+            </div>
         </div>
         {% block scripts %}{% endblock %}
     </body>
