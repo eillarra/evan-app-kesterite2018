@@ -17,9 +17,11 @@
 
           a {
             color: #039BE5; }
+            a.inherit {
+              color: inherit; }
 
-            .small p {
-              font-size: small; }
+.small p {
+  font-size: small; }
 
 .btn-info {
   background-color: #039BE5;
