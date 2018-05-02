@@ -2,7 +2,7 @@ import os
 
 from flask import Flask
 from flask_assets import Environment, Bundle
-from flask_cache import Cache
+from flask_caching import Cache
 from flask_contentful import Contentful
 from flask_sslify import SSLify
 

@@ -9,7 +9,7 @@ python_version = "3.6"
 [packages]
 flask = "*"
 flask-assets = "*"
-flask-cache = "*"
+flask-caching = "*"
 flask-contentful = "==0.0.1"
 flask-sslify = "==0.1.4"
 gunicorn = "*"
