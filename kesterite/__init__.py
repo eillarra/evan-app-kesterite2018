@@ -27,7 +27,7 @@ if 'REDIS_URL' in os.environ:
     }
 else:
     app.config['DEBUG'] = True
-    CACHE_CONFIG = {'CACHE_TYPE': 'simple'}
+    CACHE_CONFIG = {'CACHE_TYPE': 'null'}
 
 
 cache = Cache(app, config=CACHE_CONFIG)

@@ -20,7 +20,7 @@
             a.inherit {
               color: inherit; }
 
-.small p {
+.text-sm p {
   font-size: small; }
 
 .btn-info {

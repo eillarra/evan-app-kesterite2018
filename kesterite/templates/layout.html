@@ -13,16 +13,23 @@
         {% block head_scripts %}{% endblock %}
     </head>
     <body>
-        <div class="container mt-4">
+        <div class="container mt-5">
             <div class="row">
                 <div class="col-12 col-md-2 text-center">
                     <img src="{{ url_for('static', filename='kesterite9.png') }}">
                 </div>
                 <div class="col-12 col-md-10">
-                    <h4 class="m-0 mb-3">
-                        <span class="color-kesterite-dark">9th European Kesterite Workshop</span><br>
-                        <span class="color-kesterite">Ghent, 29-30 November 2018</span>
-                    </h4>
+                    <div class="row">
+                        <div class="col-12 col-md-8">
+                            <h4 class="m-0 mb-3">
+                                <span class="color-kesterite-dark">9th European Kesterite Workshop</span><br>
+                                <span class="color-kesterite">Ghent, 29-30 November 2018</span>
+                            </h4>
+                        </div>
+                        <div class="col-12 col-md-4 text-right">
+                            <a href="https://congrezzo.ugent.be/kesterite2018/tw06-kesterite-2018-registration" target="_blank" class="btn btn-success">Register now!</a>
+                        </div>
+                    </div>
                     <nav class="navbar navbar-expand bg-light p-0 rounded">
                         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
                             <span class="navbar-toggler-icon"></span>
@@ -30,7 +37,7 @@
                         <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
                             <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
                                 <li class="nav-item {% if request.path == '/' %} active{% endif %}">
-                                    <a class="nav-link" href="{{ url_for('home') }}">Home <span class="sr-only">(current)</span></a>
+                                    <a class="nav-link" href="{{ url_for('home') }}">Home</a>
                                 </li>
                                 <li class="nav-item {% if request.path == '/venue/' %} active{% endif %}">
                                     <a class="nav-link" href="{{ url_for('venue') }}">Venue & Travel</a>
@@ -41,7 +48,7 @@
                     <div class="mt-4">
                         {% block content %}{% endblock %}
                         <footer class="my-5 color-grey">
-                            <small>&copy; 2018 <strong>Ghent University</strong>. The images on this website are reproduced with the permission of the copyright owner, <a href="https://stad.gent/ghent-international" class="inherit" target="_blank">Stad Gent</a>.</small>
+                            <small>&copy; 2018 <strong>Ghent University</strong>. The images on this website are reproduced with the permission of the copyright owner, <a href="https://stad.gent/ghent-international" class="inherit" target="_blank" rel="noopener">Stad Gent</a>.</small>
                         </footer>
                     </div>
                 </div>
