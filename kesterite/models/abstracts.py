@@ -1,3 +1,5 @@
+import uuid
+
 from django.db import models
 from django.template.defaultfilters import slugify
 from django_countries.fields import CountryField
@@ -5,15 +7,22 @@ from django_countries.fields import CountryField
 
 class Abstract(models.Model):
     """
-    Pape/poster abstract.
+    Page/poster abstract.
     """
-    FOLDER = 'abstracts'
+    FOLDER = 'private/abstracts'
+    TYPE_CHOICES = (
+        ('oral', 'Oral'),
+        ('poster', 'Poster'),
+    )
 
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     name = models.CharField(max_length=160)
+    email = models.EmailField()
     affiliation = models.CharField(max_length=160)
     country = CountryField()
-    content = models.TextField(null=True, blank=True)
+    content = models.TextField()
     file = models.FileField(upload_to=FOLDER)
+    preferred_type = models.CharField(max_length=8, choices=TYPE_CHOICES, default='poster')
     created_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:

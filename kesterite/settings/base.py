@@ -133,6 +133,7 @@ TEMPLATES = [
                 'django.template.context_processors.tz',
                 'django.template.context_processors.request',
                 'django.contrib.messages.context_processors.messages',
+                'kesterite.context_processors.abstracts',
                 'kesterite.context_processors.git_rev',
             ],
         },

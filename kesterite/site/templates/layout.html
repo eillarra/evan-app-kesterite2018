@@ -31,13 +31,13 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
                         <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
-                            <li class="nav-item {% if request.path == '/' %} active{% endif %}">
+                            <li class="nav-item {% if request.resolver_match.url_name == 'homepage' %} active{% endif %}">
                                 <a class="nav-link" href="{% url 'homepage' %}">Home</a>
                             </li>
-                            <!--<li class="nav-item {% if request.path == '/abstract-submission/' %} active{% endif %}">
-                                <a class="nav-link" href="{% url 'homepage' %}">Abstract submission</a>
-                            </li>-->
-                            <li class="nav-item {% if request.path == '/venue/' %} active{% endif %}">
+                            <li class="nav-item {% if request.resolver_match.url_name == 'abstracts' %} active{% endif %}">
+                                <a class="nav-link" href="{% url 'abstracts' %}">Abstract submission</a>
+                            </li>
+                            <li class="nav-item {% if request.resolver_match.url_name == 'venue' %} active{% endif %}">
                                 <a class="nav-link" href="{% url 'venue' %}">Venue & Travel</a>
                             </li>
                         </ul>

@@ -2,7 +2,7 @@ from django.contrib import admin
 from django.contrib.contenttypes.admin import GenericTabularInline
 from django.contrib.flatpages.models import FlatPage
 
-from kesterite.models import Block, Image
+from kesterite.models import Abstract, Block, Image
 
 
 class ImagesInline(GenericTabularInline):
@@ -16,5 +16,12 @@ class BlockAdmin(admin.ModelAdmin):
     inlines = (ImagesInline,)
 
 
+class AbstractAdmin(admin.ModelAdmin):
+    date_hierarchy = 'created_at'
+    list_display = ('id', 'name', 'email', 'affiliation', 'preferred_type')
+    list_filter = ('preferred_type',)
+
+
 admin.site.unregister(FlatPage)
 admin.site.register(Block, BlockAdmin)
+admin.site.register(Abstract, AbstractAdmin)

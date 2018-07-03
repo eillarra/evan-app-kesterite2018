@@ -1,7 +1,7 @@
 from django.contrib.flatpages.sitemaps import FlatPageSitemap
 from django.contrib.flatpages.views import flatpage
 from django.contrib.sitemaps import views as sitemap_views
-from django.urls import path
+from django.urls import path, re_path
 
 import kesterite.site.views as views
 
@@ -12,8 +12,9 @@ sitemaps = {
 
 urlpatterns = [
     path('', flatpage, {'url': '/'}, name='homepage'),
-    # path('abstracts/', views.AbstractForm.as_view(), name='abstract'),
+    path('abstracts/', views.AbstractCreate.as_view(), name='abstracts'),
     path('venue/', flatpage, {'url': '/venue/'}, name='venue'),
+    re_path(r'_/assets/(?P<filename>[\w.-]+)', views.FirewallView.as_view(), name='file_download'),
     # Sitemap
     path('sitemap.xml', sitemap_views.index, {'sitemaps': sitemaps}),
     path('sitemap-<slug:section>.xml', sitemap_views.sitemap, {'sitemaps': sitemaps},

@@ -10,8 +10,6 @@ class Page(FlatPage):
 
     @cached_property
     def tbs(self):
-        for block in self.blocks.prefetch_related('images'):
-            print(block.images.first())
         return {
             block.key: block for block in self.blocks.prefetch_related('images')
         }

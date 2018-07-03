@@ -73,6 +73,12 @@ ANYMAIL = {
 }
 
 
+# https://github.com/johnsensible/django-sendfile
+
+SENDFILE_ROOT = f'{MEDIA_ROOT}private'
+SENDFILE_URL = '/media/private'
+
+
 # https://docs.djangoproject.com/en/2.0/topics/logging/#django-security
 
 LOGGING = {
