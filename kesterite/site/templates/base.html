@@ -11,12 +11,42 @@
             <link href="{% static 'scss/base.scss' %}" type="text/x-scss" rel="stylesheet">
         {% endcompress %}
         {% block styles %}{% endblock %}
+        <link href="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.css" type="text/css" rel="stylesheet">
         <title>{% block title %}9th European Kesterite Workshop{% endblock %}</title>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <meta property="og:site_name" content="Kesterite">
         <meta property="og:url" content="{{ request.build_absolute_uri }}">
         {% block structured_data %}{% endblock %}
+        {% if not debug %}
+            <script src="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.js"></script>
+            <script async src="https://www.googletagmanager.com/gtag/js?id=UA-121794286-1"></script>
+            {% compress js inline %}
+                <script>
+                    window.dataLayer = window.dataLayer || [];
+                    function gtag() {
+                        dataLayer.push(arguments);
+                    }
+                    gtag('js', new Date());
+                    gtag('config', 'UA-121794286-1');
+                </script>
+                <script>
+                    window.addEventListener('load', function() {
+                        window.cookieconsent.initialise({
+                            'palette': {
+                                'popup': {
+                                    'background': '#252e39'
+                                },
+                                'button': {
+                                    'background': '#14a7d0'
+                                }
+                            },
+                            'theme': 'edgeless'
+                        });
+                    });
+                </script>
+            {% endcompress %}
+        {% endif %}
         {% block head_scripts %}{% endblock %}
     </head>
     <body>
