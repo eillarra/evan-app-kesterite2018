@@ -1,0 +1,28 @@
+{% extends 'layout.html' %}
+
+{% load compress %}
+{% load md2 %}
+{% load staticfiles %}
+
+
+{% block title %}{{ block.super }}{% endblock %}
+
+{% block content %}
+{% with flatpage.page.tbs as text_blocks %}
+    <div class="row my-5">
+        <div class="col-12">
+            {{ text_blocks.home_welcome.content | markdown }}
+            <hr class="my-5">
+        </div>
+        <div class="col-12 col-lg-8 text-sm">
+            {{ text_blocks.home_committees.content | markdown }}
+        </div>
+        <div class="col-12 col-lg-4 text-center">
+            <hr class="d-lg-none my-5">
+            {% for logo in text_blocks.home_logos.images.all %}
+                <img src="{{ MEDIA_URL }}{{ logo.image }}" class="mb-5 mb-md-4 mx-4">
+            {% endfor %}
+        </div>
+    </div>
+{% endwith %}
+{% endblock %}

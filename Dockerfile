@@ -1,4 +1,4 @@
-FROM python:3.6-alpine3.7
+FROM python:3.6
 
 # install app
 RUN mkdir /app
@@ -7,6 +7,6 @@ COPY Pipfile Pipfile.lock /app/
 RUN pip install pipenv && pipenv install --deploy --system
 COPY . /app
 
-ENV FLASK_ENV=production
+ENV DJANGO_ENV=production
 
 EXPOSE 5000

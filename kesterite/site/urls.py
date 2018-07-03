@@ -1,0 +1,21 @@
+from django.contrib.flatpages.sitemaps import FlatPageSitemap
+from django.contrib.flatpages.views import flatpage
+from django.contrib.sitemaps import views as sitemap_views
+from django.urls import path
+
+import kesterite.site.views as views
+
+
+sitemaps = {
+    'pages': FlatPageSitemap
+}
+
+urlpatterns = [
+    path('', flatpage, {'url': '/'}, name='homepage'),
+    # path('abstracts/', views.AbstractForm.as_view(), name='abstract'),
+    path('venue/', flatpage, {'url': '/venue/'}, name='venue'),
+    # Sitemap
+    path('sitemap.xml', sitemap_views.index, {'sitemaps': sitemaps}),
+    path('sitemap-<slug:section>.xml', sitemap_views.sitemap, {'sitemaps': sitemaps},
+         name='django.contrib.sitemaps.views.sitemap'),
+]
