@@ -19,3 +19,8 @@ class Image(models.Model):
 
     class Meta:
         ordering = ['content_type', 'object_id', 'position']
+
+    def delete(self, *args, **kwargs):
+        if os.path.isfile(self.image.path):
+            os.remove(self.image.path)
+        super().delete(*args, **kwargs)

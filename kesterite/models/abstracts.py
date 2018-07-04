@@ -1,3 +1,4 @@
+import os
 import uuid
 
 from django.core.validators import FileExtensionValidator
@@ -28,6 +29,11 @@ class Abstract(models.Model):
 
     class Meta:
         ordering = ['-created_at']
+
+    def delete(self, *args, **kwargs):
+        if os.path.isfile(self.file.path):
+            os.remove(self.file.path)
+        super().delete(*args, **kwargs)
 
     def __str__(self) -> str:
         return self.name
