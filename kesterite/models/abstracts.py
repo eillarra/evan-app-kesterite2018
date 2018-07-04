@@ -1,5 +1,6 @@
 import uuid
 
+from django.core.validators import FileExtensionValidator
 from django.db import models
 from django.template.defaultfilters import slugify
 from django_countries.fields import CountryField
@@ -21,7 +22,7 @@ class Abstract(models.Model):
     affiliation = models.CharField(max_length=160)
     country = CountryField()
     content = models.TextField()
-    file = models.FileField(upload_to=FOLDER)
+    file = models.FileField(upload_to=FOLDER, validators=[FileExtensionValidator(['pdf'])])
     preferred_type = models.CharField(max_length=8, choices=TYPE_CHOICES, default='poster')
     created_at = models.DateTimeField(auto_now_add=True)
 

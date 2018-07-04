@@ -35,14 +35,14 @@ class FirewallView(View):
         if not request.user.is_staff:
             raise PermissionDenied
 
-        filename = kwargs.get('filename')
+        path, filename = kwargs.get('path'), kwargs.get('filename')
         response = HttpResponse()
-        url = f'{settings.SENDFILE_URL}/{filename}'
+        url = f'{settings.SENDFILE_URL}{path}{filename}'
         guessed_mimetype, guessed_encoding = guess_type(filename)
 
         response['X-Accel-Redirect'] = url.encode('utf-8')
         response['Content-Type'] = guessed_mimetype if guessed_mimetype else 'application/octet-stream'
-        response['Content-length'] = os.path.getsize(f'{settings.SENDFILE_ROOT}/{filename}')
+        response['Content-length'] = os.path.getsize(f'{settings.SENDFILE_ROOT}{path}{filename}')
         if guessed_encoding:
             response['Content-Encoding'] = guessed_encoding
 

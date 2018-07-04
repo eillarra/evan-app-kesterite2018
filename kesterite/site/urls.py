@@ -14,7 +14,7 @@ urlpatterns = [
     path('', flatpage, {'url': '/'}, name='homepage'),
     path('abstracts/', views.AbstractCreate.as_view(), name='abstracts'),
     path('venue/', flatpage, {'url': '/venue/'}, name='venue'),
-    re_path(r'_/assets/(?P<filename>[\w.-]+)', views.FirewallView.as_view(), name='file_download'),
+    re_path(r'media/private(?P<path>((/\w+?)+/))(?P<filename>[\w.-]+)', views.FirewallView.as_view()),
     # Sitemap
     path('sitemap.xml', sitemap_views.index, {'sitemaps': sitemaps}),
     path('sitemap-<slug:section>.xml', sitemap_views.sitemap, {'sitemaps': sitemaps},
