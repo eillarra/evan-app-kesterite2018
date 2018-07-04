@@ -15,6 +15,11 @@ class BlockAdmin(admin.ModelAdmin):
     list_filter = ('page',)
     inlines = (ImagesInline,)
 
+    def get_readonly_fields(self, request, obj=None):
+        if not request.user.is_superuser:
+            return ('key', 'notes')
+        return ()
+
 
 class AbstractAdmin(admin.ModelAdmin):
     date_hierarchy = 'created_at'

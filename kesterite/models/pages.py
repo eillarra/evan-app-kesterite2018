@@ -17,8 +17,8 @@ class Page(FlatPage):
 
 class Block(models.Model):
     page = models.ForeignKey(Page, related_name='blocks', on_delete=models.CASCADE)
-    key = models.CharField(max_length=32, editable=False)
-    notes = models.CharField(max_length=255, editable=False)
+    key = models.CharField(max_length=32)
+    notes = models.CharField(max_length=255)
     content = models.TextField()
     images = GenericRelation('kesterite.Image')
 
