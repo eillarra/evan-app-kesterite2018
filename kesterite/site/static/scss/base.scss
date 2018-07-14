@@ -2,6 +2,8 @@ $kesterite-blue-dark: #0277BD;  // Light Blue 800
 $kesterite-blue: #039BE5;  // Light Blue 600
 $kesterite-grey: #607D8B;  // Blue Grey 500
 
+$small-breakpoint: 768px;
+
 
 .color-kesterite {
     color: $kesterite-blue !important;
@@ -68,3 +70,4 @@ p {
 
 
 @import '_form.scss';
+@import '_marked.scss';

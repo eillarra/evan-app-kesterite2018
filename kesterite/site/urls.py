@@ -13,6 +13,7 @@ sitemaps = {
 urlpatterns = [
     path('', flatpage, {'url': '/'}, name='homepage'),
     path('abstracts/', views.AbstractCreate.as_view(), name='abstracts'),
+    path('phd-day/', flatpage, {'url': '/phd-day/'}, name='phd_day'),
     path('venue/', flatpage, {'url': '/venue/'}, name='venue'),
     re_path(r'media/private(?P<path>((/\w+?)+/))(?P<filename>[\w.-]+)', views.FirewallView.as_view()),
     # Sitemap

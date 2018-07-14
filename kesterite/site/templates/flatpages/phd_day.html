@@ -1,0 +1,23 @@
+{% extends 'layout.html' %}
+
+{% load crispy_forms_tags %}
+{% load md2 %}
+{% load staticfiles %}
+
+
+{% block title %}{{ flatpage.title }} - {{ block.super }}{% endblock %}
+
+{% block content %}
+{% with flatpage.page.tbs as text_blocks %}
+    <div class="row my-5">
+        <div class="col-12 col-lg-8 marked">
+            {{ text_blocks.program.content | markdown }}
+        </div>
+        <div class="col-12 col-lg-4 pl-lg-5">
+            {% if text_blocks.program.images %}
+                <img src="{{ MEDIA_URL }}{{ text_blocks.program.images.first.image }}" class="w-100">
+            {% endif %}
+        </div>
+    </div>
+{% endwith %}
+{% endblock %}
