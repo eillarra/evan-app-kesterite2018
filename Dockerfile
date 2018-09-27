@@ -1,12 +1,18 @@
-FROM python:3.6
+FROM python:3.7-alpine
 
-# install app
+# ensure Alpine Linux includes the libraries necessary for Django
 RUN mkdir /app
 WORKDIR /app
-COPY Pipfile Pipfile.lock /app/
-RUN pip install pipenv && pipenv install --deploy --system
-COPY . /app
+RUN apk add --virtual .build \
+    build-base \
+ && apk add --no-cache \
+    bash \
+    jpeg-dev zlib-dev \
+    mariadb-dev mysql-client
 
-ENV DJANGO_ENV=production
+# install app
+COPY Pipfile Pipfile.lock /app/
+RUN pip install pipenv && pipenv install --deploy --system && apk del .build
+COPY . /app
 
 EXPOSE 5000

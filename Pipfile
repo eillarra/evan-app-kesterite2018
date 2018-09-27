@@ -4,7 +4,7 @@ verify_ssl = true
 name = "pypi"
 
 [requires]
-python_version = "3.6"
+python_version = "3.7"
 
 [packages]
 boto3 = "*"
@@ -13,7 +13,6 @@ django-anymail = "*"
 django-compressor = "*"
 django-countries = "*"
 django-crispy-forms = "*"
-django-dnt = "*"
 django-libsass = "*"
 django-markdown2 = "*"
 django-recaptcha = "*"
@@ -23,12 +22,9 @@ gunicorn = "*"
 mysqlclient = "*"
 pillow = "*"
 pytz = "*"
-raven = "*"
-requests = "*"
 whitenoise = "*"
 
 [dev-packages]
-coverage = "*"
 django-debug-toolbar = "*"
 flake8 = "*"
 flake8-mypy = "*"
