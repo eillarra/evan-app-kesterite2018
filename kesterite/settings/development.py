@@ -17,7 +17,7 @@ except Exception as e:
     pass
 
 
-# https://docs.djangoproject.com/en/2.0/ref/settings/#databases
+# https://docs.djangoproject.com/en/2.1/ref/settings/#databases
 
 DATABASES = {
     'default': {
@@ -31,7 +31,7 @@ DATABASES = {
 }
 
 
-# https://docs.djangoproject.com/en/2.0/topics/cache/
+# https://docs.djangoproject.com/en/2.1/topics/cache/
 
 CACHES = {
     'default': {
@@ -40,6 +40,6 @@ CACHES = {
 }
 
 
-# https://docs.djangoproject.com/en/2.0/topics/email/
+# https://docs.djangoproject.com/en/2.1/topics/email/
 
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'

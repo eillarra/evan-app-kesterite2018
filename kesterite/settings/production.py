@@ -17,7 +17,7 @@ CSRF_COOKIE_SECURE = not DEBUG
 CSRF_USE_SESSIONS = not DEBUG
 
 
-# https://docs.djangoproject.com/en/2.0/ref/settings/#databases
+# https://docs.djangoproject.com/en/2.1/ref/settings/#databases
 
 db = urlparse(os.environ.get('DATABASE_URL'))
 DATABASES = {
@@ -32,7 +32,7 @@ DATABASES = {
 }
 
 
-# https://docs.djangoproject.com/en/2.0/topics/cache/
+# https://docs.djangoproject.com/en/2.1/topics/cache/
 
 CACHES = {
     'default': {
@@ -78,7 +78,7 @@ MEDIA_URL = f'{AWS_S3_ENDPOINT_URL}/{AWS_STORAGE_BUCKET_NAME}/media/'
 DEFAULT_FILE_STORAGE = 'kesterite.storages.MediaS3Boto3Storage'
 
 
-# https://docs.djangoproject.com/en/2.0/topics/email/
+# https://docs.djangoproject.com/en/2.1/topics/email/
 
 EMAIL_BACKEND = 'anymail.backends.mailgun.EmailBackend'
 
@@ -105,7 +105,7 @@ SENDFILE_ROOT = f'{MEDIA_ROOT}private'
 SENDFILE_URL = '/-internal'
 
 
-# https://docs.djangoproject.com/en/2.0/topics/logging/#django-security
+# https://docs.djangoproject.com/en/2.1/topics/logging/#django-security
 
 LOGGING = {
     'version': 1,

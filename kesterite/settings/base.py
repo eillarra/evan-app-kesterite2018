@@ -35,7 +35,6 @@ INSTALLED_APPS = [
     'captcha',
     'compressor',
     'crispy_forms',
-    'pipeline',
 
     # app
     'kesterite',
@@ -53,7 +52,6 @@ MIDDLEWARE = [
     'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.middleware.cache.UpdateCacheMiddleware',
     'django.middleware.gzip.GZipMiddleware',
-    # 'pipeline.middleware.MinifyHTMLMiddleware',
     'django.middleware.http.ConditionalGetMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
@@ -72,14 +70,14 @@ WSGI_APPLICATION = 'kesterite.wsgi.app'
 
 
 # Time zones
-# https://docs.djangoproject.com/en/2.0/topics/i18n/timezones/
+# https://docs.djangoproject.com/en/2.1/topics/i18n/timezones/
 
 USE_TZ = True
 TIME_ZONE = 'Europe/Brussels'
 
 
 # Internationalization
-# https://docs.djangoproject.com/en/2.0/topics/i18n/
+# https://docs.djangoproject.com/en/2.1/topics/i18n/
 
 LANGUAGE_CODE = 'en'
 USE_L10N = False
@@ -114,7 +112,7 @@ CSRF_USE_SESSIONS = not DEBUG
 X_FRAME_OPTIONS = 'DENY'
 
 
-# http://django-pipeline.readthedocs.org/en/latest/index.html
+# https://docs.djangoproject.com/en/2.1/topics/templates/
 
 TEMPLATES = [
     {
@@ -146,9 +144,8 @@ MESSAGE_TAGS = {
 
 
 # Static files (CSS, JavaScript, Images)
-# https://docs.djangoproject.com/en/2.0/howto/static-files/
-# https://docs.djangoproject.com/en/2.0/howto/static-files/deployment/
-# http://django-pipeline.readthedocs.org/en/latest/index.html
+# https://docs.djangoproject.com/en/2.1/howto/static-files/
+# https://docs.djangoproject.com/en/2.1/howto/static-files/deployment/
 
 STATIC_URL = '/static/'
 STATIC_ROOT = os.path.join(SITE_ROOT, 'www', 'static')
@@ -167,18 +164,16 @@ COMPRESS_PRECOMPILERS = (
     ('text/x-scss', 'django_libsass.SassCompiler'),
 )
 
-PIPELINE = {}
-
 
 # File uploads
-# https://docs.djangoproject.com/en/2.0/topics/http/file-uploads/
+# https://docs.djangoproject.com/en/2.1/topics/http/file-uploads/
 
 FILE_UPLOAD_PERMISSIONS = 0o644
 
 
 # wkhtmltopdf requires MEDIA configuration to be set
 # http://stackoverflow.com/questions/24071290/
-# https://docs.djangoproject.com/en/2.0/ref/settings/#media-root
+# https://docs.djangoproject.com/en/2.1/ref/settings/#media-root
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(SITE_ROOT, 'www', 'media')
@@ -199,7 +194,7 @@ CRISPY_TEMPLATE_PACK = 'bootstrap4'
 
 
 # Administration area
-# https://docs.djangoproject.com/en/2.0/ref/contrib/admin/
+# https://docs.djangoproject.com/en/2.1/ref/contrib/admin/
 
 COUNTRIES_OVERRIDE = {
     'US': 'United States',
