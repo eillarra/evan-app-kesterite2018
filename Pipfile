@@ -20,8 +20,6 @@ django-redis = "*"
 django-storages = "*"
 gunicorn = "*"
 mysqlclient = "*"
-pillow = "*"
-pytz = "*"
 whitenoise = "*"
 
 [dev-packages]

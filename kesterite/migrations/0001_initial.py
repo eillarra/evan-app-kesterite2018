@@ -30,7 +30,7 @@ class Migration(migrations.Migration):
             name='Image',
             fields=[
                 ('id', models.AutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
-                ('image', models.ImageField(blank=True, null=True, upload_to='public/images', verbose_name='Image')),
+                ('image', models.FileField(blank=True, null=True, upload_to='public/images', verbose_name='Image')),
                 ('position', models.PositiveSmallIntegerField()),
                 ('object_id', models.PositiveIntegerField()),
                 ('content_type', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, related_name='images', to='contenttypes.ContentType')),
