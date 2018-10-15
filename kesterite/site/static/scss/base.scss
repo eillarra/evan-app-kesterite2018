@@ -35,8 +35,10 @@ a {
 }
 
 p {
+    &.text-sm,
     .text-sm & {
-        font-size: small;
+        font-size: 80%;
+        line-height: 1.5;
     }
 }
 

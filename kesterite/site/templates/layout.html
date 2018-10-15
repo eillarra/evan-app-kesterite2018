@@ -49,7 +49,11 @@
                 <div class="mt-4">
                     {% block content %}{% endblock %}
                     <footer class="my-5 color-grey">
-                        <small>&copy; 2018 <strong>Ghent University</strong>. The images on this website are reproduced with the permission of the copyright owner, <a href="https://stad.gent/ghent-international" class="inherit" target="_blank" rel="noopener">Stad Gent</a>.</small>
+                        <p class="text-sm">
+                            <img src="{% static 'images/fwo.png' %}" class="float-right ml-4 mb-2">
+                            <span>&copy; 2018 <strong>Ghent University</strong>. The images on this website are reproduced with the permission of the copyright owner, <a href="https://stad.gent/ghent-international" class="inherit" target="_blank" rel="noopener">Stad Gent</a>. </span>
+                            <span>This workshop acknowledges the financial support of FWO, Research Foundation Flanders.</span>
+                        </p>
                     </footer>
                 </div>
             </div>
