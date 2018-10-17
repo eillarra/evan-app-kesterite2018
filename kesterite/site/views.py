@@ -10,21 +10,8 @@ from django.views.generic import View
 from django.views.generic.edit import CreateView
 from mimetypes import guess_type
 
-from kesterite.models import Abstract
-from .forms import AbstractForm
-
-
-class AbstractCreate(SuccessMessageMixin, CreateView):
-    model = Abstract
-    template_name = 'flatpages/abstracts.html'
-    form_class = AbstractForm
-    success_url = reverse_lazy('abstracts')
-    success_message = 'Thank you! We have received your abstract submission.'
-
-    def get_context_data(self, **kwargs):
-        context = super().get_context_data(**kwargs)
-        context['flatpage'] = FlatPage.objects.get(url='/abstracts/')
-        return context
+from kesterite.models import Abstract, PhdDayRegistration
+from .forms import AbstractForm, PhdDayRegistrationForm
 
 
 class FirewallView(View):
@@ -47,3 +34,29 @@ class FirewallView(View):
             response['Content-Encoding'] = guessed_encoding
 
         return response
+
+
+class AbstractCreate(SuccessMessageMixin, CreateView):
+    model = Abstract
+    template_name = 'flatpages/abstracts.html'
+    form_class = AbstractForm
+    success_url = reverse_lazy('abstracts')
+    success_message = 'Thank you! We have received your abstract submission.'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['flatpage'] = FlatPage.objects.get(url='/abstracts/')
+        return context
+
+
+class PhdDayRegistrationCreate(SuccessMessageMixin, CreateView):
+    model = PhdDayRegistration
+    template_name = 'flatpages/phd_day_registrations.html'
+    form_class = PhdDayRegistrationForm
+    success_url = reverse_lazy('phd_day')
+    success_message = 'Thank you! You are now registered for the Kesterite PhD day.'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['flatpage'] = FlatPage.objects.get(url='/phd-day/registration/')
+        return context

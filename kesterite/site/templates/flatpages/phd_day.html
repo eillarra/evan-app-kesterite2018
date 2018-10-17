@@ -11,6 +11,12 @@
 {% with flatpage.page.tbs as text_blocks %}
     <div class="row my-5">
         <div class="col-12 col-lg-8 marked">
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="alert alert-{{ message.tags }} mb-4" role="alert">{{message}}</div>
+                {% endfor %}
+            {% endif %}
+            <a href="{% url 'phd_day_registration' %}" class="btn btn-block btn-outline-success mb-4">Register for the PhD day (only)</a>
             {{ text_blocks.program.content | markdown }}
         </div>
         <div class="col-12 col-lg-4 pl-lg-5">

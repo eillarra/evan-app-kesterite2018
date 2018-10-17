@@ -3,3 +3,4 @@
 from .abstracts import *
 from .assets import *
 from .pages import *
+from .registrations import *
