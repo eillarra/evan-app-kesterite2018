@@ -1,31 +1,16 @@
-# --------------------
-# OS or Editor folders
-# --------------------
 .DS_Store
 ._*
-.cache
-.idea
-.project
-.settings
-.tmproj
+
+__pycache__
+*.py[cod]
+*$py.class
+.mypy_cache
 .vscode
-nbproject
-*.sublime-project
-*.sublime-workspace
-*.mo
-Thumbs.db
 
-
-# ---
-# APP
-# ---
 .coverage
-*.pyc
-*.pyo
-www/static/CACHE/*
-
-
-# -------------
-# CONFIGURATION
-# -------------
-config.json
+.env
+.pytest_cache
+celerybeat-schedule
+dev.db
+htmlcov
+test-reports

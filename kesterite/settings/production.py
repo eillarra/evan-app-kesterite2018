@@ -17,21 +17,6 @@ CSRF_COOKIE_SECURE = not DEBUG
 CSRF_USE_SESSIONS = not DEBUG
 
 
-# https://docs.djangoproject.com/en/2.1/ref/settings/#databases
-
-db = urlparse(os.environ.get('DATABASE_URL'))
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': db.path[1:],
-        'USER': db.username,
-        'PASSWORD': db.password,
-        'HOST': db.hostname,
-        'PORT': db.port,
-    }
-}
-
-
 # https://docs.djangoproject.com/en/2.1/topics/cache/
 
 CACHES = {

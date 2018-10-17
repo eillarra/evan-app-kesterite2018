@@ -1,6 +1,6 @@
-boto3==1.9.23
-botocore==1.12.23
-certifi==2018.8.24
+boto3==1.9.25
+botocore==1.12.25
+certifi==2018.10.15
 chardet==3.0.4
 django-anymail==4.3
 django-appconf==1.0.2
