@@ -56,6 +56,12 @@ USE_ETAGS = True
 # https://docs.djangoproject.com/en/2.1/howto/static-files/deployment/
 # https://django-compressor.readthedocs.io/en/latest/
 
+# statics
+
+STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+
+# media
+
 AWS_ACCESS_KEY_ID = os.environ.get('MINIO_ACCESS_KEY')
 AWS_SECRET_ACCESS_KEY = os.environ.get('MINIO_SECRET_KEY')
 AWS_DEFAULT_ACL = 'public-read'
@@ -67,12 +73,6 @@ AWS_STORAGE_BUCKET_NAME = 'kesterite'
 AWS_S3_OBJECT_PARAMETERS = {
     'CacheControl': 'max-age=31536000',
 }
-
-COMPRESS_URL = f'{AWS_S3_ENDPOINT_URL}/{AWS_STORAGE_BUCKET_NAME}/statics/'
-COMPRESS_STORAGE = 'kesterite.storages.StaticsS3Boto3Storage'
-
-STATIC_URL = COMPRESS_URL
-STATICFILES_STORAGE = 'kesterite.storages.CachedS3Boto3Storage'
 
 MEDIA_URL = f'{AWS_S3_ENDPOINT_URL}/{AWS_STORAGE_BUCKET_NAME}/media/'
 DEFAULT_FILE_STORAGE = 'kesterite.storages.MediaS3Boto3Storage'
