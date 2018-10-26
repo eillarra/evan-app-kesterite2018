@@ -7,7 +7,7 @@ DEBUG = False
 
 APP_DOMAIN = 'kesterite.eu'
 ALLOWED_HOSTS = ('www.{0}'.format(APP_DOMAIN),)
-MEDIA_ROOT = '/storage/sites/kesterite/media/'
+MEDIA_ROOT = '/storage/media/'
 
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 SESSION_COOKIE_SECURE = not DEBUG
