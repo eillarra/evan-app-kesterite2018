@@ -7,7 +7,7 @@ DEBUG = False
 
 APP_DOMAIN = 'kesterite.eu'
 ALLOWED_HOSTS = ('www.{0}'.format(APP_DOMAIN),)
-MEDIA_ROOT = '/storage/sites/kesterite/'
+MEDIA_ROOT = '/storage/sites/kesterite/media/'
 
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 SESSION_COOKIE_SECURE = not DEBUG
@@ -34,31 +34,6 @@ CACHES = {
 
 CACHE_MIDDLEWARE_SECONDS = 30
 USE_ETAGS = True
-
-
-# https://docs.djangoproject.com/en/2.1/howto/static-files/deployment/
-# https://django-compressor.readthedocs.io/en/latest/
-
-# statics
-
-STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
-
-# media
-
-AWS_ACCESS_KEY_ID = os.environ.get('MINIO_ACCESS_KEY')
-AWS_SECRET_ACCESS_KEY = os.environ.get('MINIO_SECRET_KEY')
-AWS_DEFAULT_ACL = 'public-read'
-AWS_QUERYSTRING_AUTH = False
-AWS_IS_GZIPPED = True
-
-AWS_S3_ENDPOINT_URL = os.environ.get('MINIO_ENDPOINT_URL')
-AWS_STORAGE_BUCKET_NAME = 'kesterite'
-AWS_S3_OBJECT_PARAMETERS = {
-    'CacheControl': 'max-age=31536000',
-}
-
-MEDIA_URL = f'{AWS_S3_ENDPOINT_URL}/{AWS_STORAGE_BUCKET_NAME}/media/'
-DEFAULT_FILE_STORAGE = 'kesterite.storages.MediaS3Boto3Storage'
 
 
 # https://docs.djangoproject.com/en/2.1/topics/email/
