@@ -5,14 +5,14 @@ from .base import *  # noqa
 
 DEBUG = False
 
-APP_DOMAIN = 'kesterite.eu'
-ALLOWED_HOSTS = ('www.{0}'.format(APP_DOMAIN),)
-MEDIA_ROOT = '/storage/media/'
+ALLOWED_HOSTS = (os.environ.get("DJANGO_ALLOWED_HOST", "www.kesterite.eu"),)
+MEDIA_ROOT = "/storage/media/"
 
-SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
-SESSION_COOKIE_SECURE = not DEBUG
-CSRF_COOKIE_SECURE = not DEBUG
-CSRF_USE_SESSIONS = not DEBUG
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+SECURE_HSTS_SECONDS = 31536000
+SESSION_COOKIE_SECURE = True
+CSRF_COOKIE_SECURE = True
+CSRF_USE_SESSIONS = True
 
 
 # https://docs.djangoproject.com/en/2.1/topics/cache/
@@ -36,25 +36,14 @@ CACHE_MIDDLEWARE_SECONDS = 30
 USE_ETAGS = True
 
 
-# https://docs.djangoproject.com/en/2.1/topics/email/
+# https://docs.djangoproject.com/en/dev/topics/email/
 
-EMAIL_BACKEND = 'anymail.backends.mailgun.EmailBackend'
+DEFAULT_FROM_EMAIL = "Kesterite <kesterite@ugent.be>"
+SERVER_EMAIL = "no-reply@ugent.be"
+EMAIL_SUBJECT_PREFIX = "[Kesterite] "
 
-DEFAULT_FROM_EMAIL = 'Kesterite <webmaster@{0}>'.format(APP_DOMAIN)
-SERVER_EMAIL = 'root@{0}'.format(APP_DOMAIN)
-EMAIL_SUBJECT_PREFIX = '[{0}] '.format(APP_DOMAIN)
-
-ANYMAIL = {
-    'MAILGUN_API_URL': os.environ.get('MAILGUN_API_URL', 'https://api.eu.mailgun.net/v3'),
-    'MAILGUN_API_KEY': os.environ.get('MAILGUN_API_KEY', 'MAILGUN_API_KEY'),
-    'MAILGUN_SEND_DEFAULTS': {
-        'esp_extra': {
-            'sender_domain': os.environ.get('MAILGUN_SENDER_DOMAIN', 'MAILGUN_SENDER_DOMAIN'),
-            'o:tag': 'kesterite',
-            'o:testmode': 'no',
-        }
-    }
-}
+EMAIL_HOST = "smtprelay.ugent.be"
+EMAIL_PORT = 25
 
 
 # https://github.com/johnsensible/django-sendfile
@@ -66,17 +55,6 @@ SENDFILE_URL = '/-internal'
 # https://docs.djangoproject.com/en/2.1/topics/logging/#django-security
 
 LOGGING = {
-    'version': 1,
-    'disable_existing_loggers': False,
-    'handlers': {
-        'null': {
-            'class': 'logging.NullHandler',
-        },
-    },
-    'loggers': {
-        'django.security.DisallowedHost': {
-            'handlers': ['null'],
-            'propagate': False,
-        },
-    }
+    "version": 1,
+    "disable_existing_loggers": True,
 }

@@ -8,8 +8,6 @@ from kesterite.models import Abstract, PhdDayRegistration
 
 
 class AbstractForm(forms.ModelForm):
-    captcha = None if settings.DEBUG else ReCaptchaField(attrs={'theme': 'clean'})
-
     class Meta(object):
         model = Abstract
         fields = '__all__'
@@ -31,10 +29,11 @@ class AbstractForm(forms.ModelForm):
         self.helper = FormHelper()
         self.helper.add_input(Submit('submit', 'Submit abstract', css_class='btn btn-primary mt-3'))
 
+        if not settings.DEBUG:
+            self.fields["captcha"] = ReCaptchaField()
+
 
 class PhdDayRegistrationForm(forms.ModelForm):
-    captcha = None if settings.DEBUG else ReCaptchaField(attrs={'theme': 'clean'})
-
     class Meta(object):
         model = PhdDayRegistration
         fields = '__all__'
@@ -47,3 +46,6 @@ class PhdDayRegistrationForm(forms.ModelForm):
         super().__init__(*args, **kwargs)
         self.helper = FormHelper()
         self.helper.add_input(Submit('submit', 'Register for the PhD day', css_class='btn btn-primary mt-3'))
+
+        if not settings.DEBUG:
+            self.fields["captcha"] = ReCaptchaField()
