@@ -1,7 +1,7 @@
 # Kesterite 2018 archive
 
 Static archive of the 9th European Kesterite Workshop (Ghent, 29-30 November 2018). The
-site replaces the retired dynamic Django site at `2018.kesterite.eu`.
+site replaces the retired dynamic Django site at `kesterite2018.ugent.be`.
 
 ## Content
 
