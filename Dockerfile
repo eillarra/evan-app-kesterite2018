@@ -16,7 +16,7 @@ RUN rm -rf evan-kit && \
   git clone https://github.com/eillarra/evan-kit.git evan-kit && \
   git -C evan-kit checkout "$EVAN_KIT_REF"
 
-RUN yarn install --immutable
+RUN yarn install
 RUN yarn build:archived
 
 FROM nginx:1-alpine
