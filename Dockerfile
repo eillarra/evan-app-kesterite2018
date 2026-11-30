@@ -19,7 +19,8 @@ RUN rm -rf evan-kit && \
 RUN yarn install --immutable
 RUN yarn build:archived
 
-FROM nginx:alpine
+FROM nginx:1-alpine
+RUN sed -i 's/^worker_processes .*/worker_processes 1;/' /etc/nginx/nginx.conf
 
 COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/dist/spa /usr/share/nginx/html
