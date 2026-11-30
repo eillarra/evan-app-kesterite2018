@@ -1,0 +1,223 @@
+[
+  {
+    "id": 130,
+    "files": [],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/130/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/130/",
+    "key": "home_committees",
+    "value": "__Organizing Committee__\r\n\r\nJohan Lauwaert, *Ghent University*  \r\nFilip Strubbe, *Ghent University*  \r\nSamira Khelifi, *Ghent University*  \r\nBart Vermang, *University of Hasselt*  \r\nGuy Brammertz, *Imec*  \r\nEdgardo Saucedo, *Irec*\r\n\r\n__Scientific Committee__\r\n\r\nGuy Brammertz, *imec*  \r\nIan Forbes, *Northumbria University*  \r\nMaarja Grossberg, *Talinn University*  \r\nJoke Hadermann, *University of Antwerp*   \r\nSamira Khelifi, *Ghent University*  \r\nJohan Lauwaert, *Ghent University*  \r\nYaroslav Romanyuk, *Empa – Swiss Federal Laboratories for Science and Technology*  \r\nEgardo Saucedo, *IREC – Catalonia Institute for Energy Research*  \r\nBart Vermang, *Universtity of Hasselt*\r\n\r\n__PhD pre-meeting workshop organizers__\r\n\r\nJacob Andrade, *IREC – Catalonia Institute for Energy Research*  \r\nIngrid Amer Cid, *Ghent University*  \r\nThierry Kohl, *imec*  \r\nSheng Yang, *Ghent University*",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 131,
+    "files": [
+      {
+        "id": 2734,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2734/",
+        "visibility": "public",
+        "file": "/data/media/1-ugent_qyCAlFnm.png",
+        "description": "1-ugent",
+        "tags": []
+      },
+      {
+        "id": 2735,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2735/",
+        "visibility": "public",
+        "file": "/data/media/2-uhasselt_logo_2x_E52ekF1K.png",
+        "description": "2-uhasselt_logo_2x",
+        "tags": []
+      },
+      {
+        "id": 2736,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2736/",
+        "visibility": "public",
+        "file": "/data/media/2b-antwerp_ODFygxxg.png",
+        "description": "2b-antwerp",
+        "tags": []
+      },
+      {
+        "id": 2737,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2737/",
+        "visibility": "public",
+        "file": "/data/media/3-logo-imec_blacksvg_eBysP55n.png",
+        "description": "3-LOGO-IMEC_black.svg",
+        "tags": []
+      },
+      {
+        "id": 2738,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2738/",
+        "visibility": "public",
+        "file": "/data/media/4-irec_7qppChT4.png",
+        "description": "4-irec",
+        "tags": []
+      },
+      {
+        "id": 2739,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2739/",
+        "visibility": "public",
+        "file": "/data/media/5-ttu_logo_lyhend_alternatiivne_est_0nvGONWc.png",
+        "description": "5-TTU_logo_lyhend_alternatiivne_EST",
+        "tags": []
+      },
+      {
+        "id": 2740,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2740/",
+        "visibility": "public",
+        "file": "/data/media/6-company_logo_r-J7QlXv.png",
+        "description": "6-company_logo",
+        "tags": []
+      },
+      {
+        "id": 2741,
+        "self": "https://evan.ugent.be/api/v1/rel/22/131/files/2741/",
+        "visibility": "public",
+        "file": "/data/media/7-nu_logo_black_pngsmall2_h_QIGgSH.png",
+        "description": "7-NU_logo_black_PNGSmall2",
+        "tags": []
+      }
+    ],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/131/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/131/",
+    "key": "home_logos",
+    "value": "Sponsors",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 139,
+    "files": [],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/139/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/139/",
+    "key": "phd_day_registration",
+    "value": "The PhD day will be organized, **prior to the 9th European Kesterite Workshop**, at [EnergyVille](http://www.energyville.be/ \"EnergyVille\") on November 28th (bus transport to Genk is foreseen free of charge). The meeting will be completely student organized and allow participating PhD students to present and discuss interesting topics among themselves.",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 137,
+    "files": [
+      {
+        "id": 2744,
+        "self": "https://evan.ugent.be/api/v1/rel/22/137/files/2744/",
+        "visibility": "public",
+        "file": "/data/media/panels_HuAnX_y5.jpg",
+        "description": "panels",
+        "tags": []
+      }
+    ],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/137/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/137/",
+    "key": "program",
+    "value": "The PhD day will be organized, **prior to the 9th European Kesterite Workshop**, at [EnergyVille](http://www.energyville.be/ \"EnergyVille\") on November 28th (bus transport to Genk is foreseen free of charge). The meeting will be completely student organized and allow participating PhD students to present and discuss interesting topics among themselves.\r\n\r\n## Talks about characterization techniques\r\n\r\n- Raman Spectroscopy\r\n- Accelerated Lifetime Testing\r\n- Atom Probe Tomography\r\n- Modeling thin film solar cell with SCAPS\r\n\r\n## Round Robin experiment\r\n\r\nA Round Robin Experiment is an interlaboratory study. It will consist on interchanging your samples between the different PhD students assisting to the PhD day pre-workshop. The aim is to receive further information (characterization) of your own samples from other laboratories which may use different techniques or methodology. A part from being a good way of networking this test will provide reliability and an extra evaluation on your samples.\r\n\r\nClose to the PhD day date, we will provide to all participants the specific survey to be able to take part on the Round Robin Experiment.\r\n\r\n## Invited industries\r\n\r\n- dr.Koen Decok from SOFICS bvba \r\n- dr. Yi Ren from Midsummer\r\n\r\n## Lab tour EnergyVille2\r\n\r\n## Program\r\n\r\n9:45h\tDeparture from Leuven (free bus)\r\n\r\n10:40h\tArrival al EnergyVille\r\n\r\n11:25h\tMorning session:  characterization techniques for solar cells \r\n\r\n12:35h\tLunch\r\n\r\n13:30h\tNoon session:  characterization techniques for solar cells \r\n\r\n14:45h\tOpen discussion\r\n\r\n15:45h\tRound Robin experiment\r\n\r\n16:35h\tAfternoon session: Invited industries\r\n\r\n18:15h\tLab Tour in EnergiVielle2\r\n\r\nBus from Genk to Gent (out of charge)",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 138,
+    "files": [
+      {
+        "id": 2745,
+        "self": "https://evan.ugent.be/api/v1/rel/22/138/files/2745/",
+        "visibility": "public",
+        "file": "/data/media/9thkesteriteworkshopprogram_nIpQdDM3.pdf",
+        "description": "Workshop programme (PDF)",
+        "tags": []
+      }
+    ],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/138/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/138/",
+    "key": "schedule",
+    "value": "You can download the full program for the Kesterite Workshop [here](https://evan.ugent.be/media/files/22/138/9thkesteriteworkshopprogram_nIpQdDM3.pdf).",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 136,
+    "files": [],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/136/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/136/",
+    "key": "submissions_closed",
+    "value": "Thank you very much for your interest in the 9th European Kesterite Workshop.\n\nAbstract submission is currently closed. We will add more information about the Workshop soon.",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 135,
+    "files": [
+      {
+        "id": 2743,
+        "self": "https://evan.ugent.be/api/v1/rel/22/135/files/2743/",
+        "visibility": "public",
+        "file": "/data/media/9-kesterite-abstract-template_3X4wxmoc.doc",
+        "description": "Abstract template (Word)",
+        "tags": []
+      }
+    ],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/135/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/135/",
+    "key": "submissions_open",
+    "value": "Thank you very much for your interest in the 9th European Kesterite Workshop.\r\n\r\nPlease use the [Word template available on this page](https://evan.ugent.be/media/files/22/135/9-kesterite-abstract-template_3X4wxmoc.doc) for the submission of your abstract. The abstract deadline is the 7th of September 2018.",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 133,
+    "files": [],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/133/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/133/",
+    "key": "venue_accommodation",
+    "value": "All these hotels are located at walking distance from the main venue:\r\n\r\n- NH Gent Belfort (from 111 EUR / night)\r\n- ibis Gent Centrum St. Baafs Kathedraal (from 95 EUR/night)\r\n- Novotel Gent Centrum (from 119 EUR/night)\r\n- Marriott Hotel (from 273 EUR/night)\r\n- Hotel Monasterium PoortAckere (from 87 EUR/night)\r\n- Guesthouse PoortAckere (from 45 EUR/night)\r\n- Hostel Uppelink Ghent (from 18 EUR/night)",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 132,
+    "files": [
+      {
+        "id": 2742,
+        "self": "https://evan.ugent.be/api/v1/rel/22/132/files/2742/",
+        "visibility": "public",
+        "file": "/data/media/het-pand-patio207967a4f080_lmGwtoTz.jpg",
+        "description": "het-pand--patio.207967a4f080",
+        "tags": []
+      }
+    ],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/132/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/132/",
+    "key": "venue_presentation",
+    "value": "[Het Pand](https://goo.gl/maps/BuoTnRVVRrK2), a former Dominican monastery, is located in the historical centre of the city, on the banks of the river Leie. The oldest parts of this impressive building date from the 13th century. During five centuries it was extended and refashioned in different styles. Since its rehabilitation and restoration, finished in 1991, \"Het Pand\" has been offering a wide range of possibilities for the organisation of scientific congresses and cultural events. Het Pand houses some valuable collections, such as the rich ethnographical and archaeological collections of the university, the Museum for the History of Medicine, full-size photographs of paintings of Brueghel and Early Flemish Masters, and an interesting collection of stained glass.\r\n\r\n<h4 class=\"mt-4\">Dinner on Thursday evening</h4>\r\n<h5 class=\"color-grey mb-4\">Monasterium Poortackere</h5>\r\n\r\nOn Thursday evening the dinner will take place at 7pm at [Monasterium Poortackere](https://goo.gl/maps/tJiwoXYGP6D2), Oude Houtlei 56, Ghent.",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  },
+  {
+    "id": 134,
+    "files": [],
+    "rel_files": "https://evan.ugent.be/api/v1/rel/22/134/files/",
+    "self": "https://evan.ugent.be/api/v1/contents/134/",
+    "key": "venue_transportation",
+    "value": "When arriving in Brussels Airport, please take a train to Gent-Sint-Pieters at the Airport Train Station. This is located below the terminal (basement level -1). There is one fast direct train from Brussels Airport to Gent-Sint-Pieters per hour. The journey takes about 1 hour. There is also a slower direct train (via Aalst-Alost) that takes 1.5 hours. If you cannot take the direct train, you can also take any train to Brussels Central Station and change there to a train that does go to Gent-Sint-Pieters directly. Train schedules can be found at [http://www.belgianrail.be/en](http://www.belgianrail.be/en).\r\n\r\nWhen arriving in Ghent, you can take tram 1 (goes every 6 minutes) or tram 24 (goes every 20 minutes) to the city center. The stop Korenmarkt is closest to the congress center where the Kesterite Workshop takes place.\r\n\r\nAlternatively, you can take a taxi in front of Gent-Sint-Pieters station (down the slope on the left side when you exist the station). A taxi ride should cost around 15 EUR and takes appr. 15 minutes depending on traffic.",
+    "config": {
+      "markdown": true,
+      "file_uploader": null
+    }
+  }
+]

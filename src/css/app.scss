@@ -1,0 +1,280 @@
+// Global styles for the archived Kesterite 2018 site.
+
+$kesterite-blue-dark: #0277bd;
+$kesterite-blue: #039be5;
+$kesterite-grey: #607d8b;
+$page-width: 1100px;
+$page-bg: #f1f5f7;
+$border-color: #e2e8ec;
+
+body {
+  background-color: $page-bg;
+}
+
+a {
+  color: $kesterite-blue;
+}
+
+.kesterite__content {
+  width: 100%;
+  max-width: $page-width;
+  margin: 0 auto;
+}
+
+.kesterite__header {
+  box-shadow: 0 1px 3px rgb(0 0 0 / 8%);
+}
+
+.kesterite__header-inner {
+  gap: 16px;
+}
+
+.kesterite__brand {
+  text-decoration: none;
+}
+
+.kesterite__logo {
+  height: 56px;
+  width: auto;
+}
+
+.kesterite__title {
+  color: $kesterite-blue-dark;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.kesterite__subtitle {
+  color: $kesterite-blue;
+  font-weight: 600;
+}
+
+.kesterite__archive-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  color: #01579b;
+  background: #e1f5fe;
+  border: 1px solid #b3e5fc;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.kesterite__nav-bar {
+  padding-bottom: 0;
+}
+
+.kesterite__tabs {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+
+.kesterite__tab {
+  color: $kesterite-grey;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.kesterite__tabs .q-tab--active {
+  color: $kesterite-blue-dark;
+}
+
+.kesterite__main {
+  padding: 2rem;
+  background: white;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 4%);
+}
+
+.kesterite__page-title {
+  margin: 0 0 0.25rem;
+  color: $kesterite-blue-dark;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.kesterite__section-title {
+  margin: 1.75rem 0 0.75rem;
+  padding-bottom: 0.35rem;
+  color: $kesterite-blue-dark;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.3;
+  border-bottom: 1px solid $border-color;
+}
+
+.kesterite__section-title:first-child {
+  margin-top: 0;
+}
+
+.kesterite__side-title {
+  margin: 0 0 0.75rem;
+  color: $kesterite-grey;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.kesterite__venue-name {
+  margin: 0 0 1rem;
+  color: $kesterite-grey;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.kesterite__banner {
+  background: #e1f5fe;
+  color: #01579b;
+}
+
+.kesterite__sponsor-logo {
+  max-height: 64px;
+  max-width: 150px;
+  object-fit: contain;
+}
+
+.kesterite__photo {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.kesterite__footer {
+  color: #546e7a;
+}
+
+.kesterite__footer p {
+  line-height: 1.6;
+}
+
+.kesterite__fwo {
+  max-height: 36px;
+  width: auto;
+}
+
+.kesterite__button-icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  flex: 0 0 auto;
+}
+
+.kesterite__prose {
+  line-height: 1.6;
+}
+
+.kesterite__prose h1,
+.kesterite__prose h2,
+.kesterite__prose h3,
+.kesterite__prose h4,
+.kesterite__prose h5 {
+  margin: 1.25rem 0 0.5rem;
+  color: $kesterite-blue-dark;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.kesterite__prose h1 {
+  font-size: 1.5rem;
+}
+
+.kesterite__prose h2 {
+  font-size: 1.3rem;
+}
+
+.kesterite__prose h3 {
+  font-size: 1.15rem;
+}
+
+.kesterite__prose h4 {
+  font-size: 1.05rem;
+}
+
+.kesterite__prose h5 {
+  font-size: 0.95rem;
+}
+
+.kesterite__prose p {
+  margin: 0 0 0.85rem;
+}
+
+.kesterite__prose ul {
+  margin: 0 0 0.85rem;
+  padding-left: 1.25rem;
+}
+
+.kesterite__prose li {
+  margin-bottom: 0.2rem;
+}
+
+/* Compatibility with the Bootstrap utility classes kept in the legacy content. */
+.kesterite__prose .mt-4 {
+  margin-top: 1.5rem;
+}
+
+.kesterite__prose .mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.kesterite__prose .color-grey {
+  color: $kesterite-grey;
+}
+
+.kesterite__prose .text-sm {
+  font-size: 0.875rem;
+}
+
+/* MarkedDiv's own wrapper class. */
+.evan__marked img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 1024px) {
+  .kesterite__column-main {
+    padding-right: 2rem;
+  }
+
+  .kesterite__column-side {
+    padding-left: 2rem;
+    border-left: 1px solid $border-color;
+  }
+}
+
+@media (max-width: 1023px) {
+  .kesterite__column-side {
+    margin-top: 1.5rem;
+  }
+}
+
+@media (max-width: 599px) {
+  .kesterite__main {
+    padding: 1.25rem;
+  }
+
+  .kesterite__logo {
+    height: 44px;
+  }
+
+  .kesterite__title {
+    font-size: 1rem;
+  }
+
+  .kesterite__page-title {
+    font-size: 1.4rem;
+  }
+
+  .kesterite__tab {
+    font-size: 0.85rem;
+  }
+
+  .kesterite__tabs .kesterite__tab {
+    padding: 0 8px;
+  }
+}

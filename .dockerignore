@@ -1,0 +1,14 @@
+.git
+.gitmodules
+.github
+evan-kit
+node_modules
+**/node_modules
+dist
+.quasar
+quasar.config.*.temporary.compiled*
+.DS_Store
+.env
+.env.*
+/data
+/.local

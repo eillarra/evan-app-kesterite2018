@@ -1,40 +1,68 @@
-The Kesterite website uses [Django](https://www.djangoproject.com/).
+# Kesterite 2018 archive
 
-Application dependencies
-------------------------
-The application uses the [pip Package Manager](http://pip.readthedocs.org/en/latest/) to install dependencies.
-While in development, you will need to read the dependencies from the following file (includes packages like
-`debug_toolbar`):
+Static archive of the 9th European Kesterite Workshop (Ghent, 29-30 November 2018). The
+site replaces the retired dynamic Django site at `2018.kesterite.eu`.
 
-    $ pip install -r requirements.txt
+## Content
 
-Configuration
--------------
-The application looks for the necessary configuration/credentials in a JSON file at the root folder.
+All content lives in Evan as the hidden event `kesterite2018`:
 
-For development, just copy `creds.json.txt` to `creds.json` and fill in the options (only real database information is
-strictly necessary).
+- event presentation, dates and city from the Evan event;
+- content blocks `home_committees`, `home_logos`, `venue_presentation`,
+  `venue_accommodation`, `venue_transportation`, `submissions_open`,
+  `submissions_closed`, `program`, `schedule` and `phd_day_registration`;
+- public files attached to those blocks (sponsor logos, venue and programme photos, the
+  abstract template and the programme PDF).
 
-Once the database configuration is filled in you can generate the necessary tables and load some fixtures using
-`manage.py`:
+The public snapshot in `public/data/` is committed so the archive can be rebuilt without
+the Evan API. To refresh it after a content change:
 
-    $ python manage.py migrate
+```bash
+yarn archive
+```
 
-Running the server
-------------------
-    $ python manage.py runserver
+This runs `evan-kit`'s archive script against `https://evan.ugent.be/api/v1/` and
+rewrites the file URLs to `/data/media/...`.
 
-Running spec tests
-------------------
-    $ python manage.py test kesterite
+## Development
 
-Coverage of the tests
----------------------
-    $ coverage run --source='kesterite' manage.py test kesterite
-    $ coverage report -m
+```bash
+corepack enable
+yarn
+yarn dev
+```
 
-Style guide
------------
-Unless otherwise specified, follow
-[Django Coding Style](https://docs.djangoproject.com/en/2.0/internals/contributing/writing-code/coding-style/).
-Tab size is 4 **spaces**. Maximum line length is 120. All changes should include tests and pass `flake8`.
+Without `ARCHIVED`, the app fetches the live Evan API. To develop against the committed
+snapshot, build with `ARCHIVED=true`.
+
+## Build
+
+```bash
+yarn build:archived   # static SPA in dist/spa, served from public/data
+```
+
+`yarn build` builds the live-API version.
+
+## Routes
+
+The old URLs are preserved:
+
+- `/`
+- `/venue/`
+- `/abstracts/`
+- `/phd-day/`
+- `/phd-day/registration/` redirects to `/phd-day/`
+- `/schedule/`
+
+## Deploy
+
+The included `Dockerfile` builds the archived SPA and serves it with nginx, including the
+history-mode fallback and the cache headers in `deploy/nginx.conf`.
+
+`evan-kit` is a pinned submodule (`2e85809`). Dokku does not send submodule contents, so
+the Dockerfile clones that exact checkout before `yarn install`.
+
+## Privacy
+
+Only public workshop content is imported and archived. The legacy abstracts, PhD-day
+registrations, users and private PDFs are not part of this repository.

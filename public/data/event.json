@@ -1,0 +1,81 @@
+{
+  "files": [],
+  "rel_files": "https://evan.ugent.be/api/v1/rel/20/37/files/",
+  "self": "https://evan.ugent.be/api/v1/events/kesterite2018/",
+  "url": "/e/kesterite2018/",
+  "manage_url": "/e/kesterite2018/manage/",
+  "country": {
+    "code": "BE",
+    "name": "Belgium"
+  },
+  "is_open_for_registration": false,
+  "is_active": false,
+  "is_closed": true,
+  "is_listed": false,
+  "tracks": [],
+  "topics": [],
+  "registration_url": null,
+  "registration_early_deadline": null,
+  "allows_invoices": false,
+  "allows_payments": false,
+  "is_open_for_abstract_submission": false,
+  "fees": [],
+  "modules": {
+    "payments": false,
+    "content": true,
+    "program": false,
+    "papers": false,
+    "communications": false
+  },
+  "dates_display": "November 29-30, 2018",
+  "sponsors": [],
+  "venues": [],
+  "registration_configuration": {
+    "fee_selection": null,
+    "form_fields": [],
+    "accompanying_persons": true,
+    "program_session_selection": false
+  },
+  "is_virtual": false,
+  "code": "kesterite2018",
+  "name": "Kesterite 2018",
+  "full_name": "9th European Kesterite Workshop",
+  "city": "Ghent",
+  "presentation": "Dear Kesterite researchers,\r\n\r\nWe are honored to invite you to the 9th European Kesterite Workshop, which will be held at Het Pand, Ghent University, Belgium from November 29th to November 30th 2018.\r\n\r\nThe Kesterite workshop 2018 follows the tradition of the previous editions by stimulating the discussion on the issues and current understanding of Kesterites. Aiming to motivate the valued open character with a focus on important and unpublished results.\r\n\r\nWe welcome your abstract submissions from Monday July 16th until Friday September 7th 2018. \r\n\r\nThe PhD day will be organized at [EnergyVille](http://www.energyville.be/ \"EnergyVille\") on November 28th (bus transport to Genk is foreseen free of charge). The meeting will be completely student organized and allow participating PhD students to present and discuss interesting topics among themselves.\r\n\r\nPlease spread the message and book your agenda’s accordingly!",
+  "website": "https://kesterite2018.ugent.be/",
+  "hashtag": "",
+  "start_date": "2018-11-29",
+  "end_date": "2018-11-30",
+  "registration_start_date": "2018-07-16",
+  "registration_deadline": "2018-11-29T00:59:00+01:00",
+  "registration_onsite_deadline": null,
+  "social_event_bundle_fee": 0,
+  "email": "",
+  "registration_audience": "public",
+  "listing_status": "declined",
+  "listing_decided_at": null,
+  "decline_reason": "Historical event imported from the retired 2018 workshop site; not listed on Evan.",
+  "registration_config": {
+    "form_fields": [],
+    "fee_selection": null,
+    "accompanying_persons": true,
+    "program_session_selection": false
+  },
+  "extra_data": {
+    "badges": {
+      "guest": "#059669",
+      "default": "#2563eb",
+      "sort_by": "first_name",
+      "group_by": "none",
+      "show_logo": false,
+      "fee_colors": {},
+      "icons_enabled": false,
+      "qr_contact_card": false,
+      "show_camera_icon": false
+    },
+    "sponsor_types": [],
+    "important_dates": []
+  },
+  "registrations_count": 0,
+  "listing_decided_by": null
+}

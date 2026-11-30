@@ -1,13 +1,27 @@
-FROM python:3.8-slim
+FROM node:24-slim AS build
 
 RUN apt-get update && \
-  apt-get install -y build-essential default-libmysqlclient-dev && \
+  apt-get install -y --no-install-recommends git ca-certificates && \
   rm -rf /var/lib/apt/lists/*
+RUN corepack enable && corepack prepare yarn@stable --activate
 
 WORKDIR /app
-COPY requirements.txt /app/
-RUN pip install --no-cache-dir -q -r requirements.txt
 
-COPY . /app
+COPY . .
 
-EXPOSE 5000
+# Dokku sends the parent repository without submodule contents. Fetch the
+# pinned evan-kit checkout explicitly so the file:./evan-kit dependency exists.
+ARG EVAN_KIT_REF=2e85809
+RUN rm -rf evan-kit && \
+  git clone https://github.com/eillarra/evan-kit.git evan-kit && \
+  git -C evan-kit checkout "$EVAN_KIT_REF"
+
+RUN yarn install --immutable
+RUN yarn build:archived
+
+FROM nginx:alpine
+
+COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build /app/dist/spa /usr/share/nginx/html
+
+EXPOSE 80
